@@ -30,8 +30,8 @@ class GeneratedStoriesPage extends StatefulWidget {
 }
 
 class _GeneratedStoriesPageState extends State<GeneratedStoriesPage> {
-  static const String geminiApiKey = 'AIzaSyAFLr1NU4xEDZwvp2-49nwJ7XdBeDrqLLU';
-  static const String geminiModel = 'gemini-2.5-flash-lite';
+  static const String geminiApiKey = '';
+  static const String geminiModel = '';
 
   bool isLoading = true;
   bool isFavourite = false;
