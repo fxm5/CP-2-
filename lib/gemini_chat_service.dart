@@ -16,7 +16,7 @@ class ChatMessage {
 
 class GeminiChatService {
   static const String _apiKey =
-      'AIzaSyDCGNUcccyE4TG_j2M4fN2qWjJ3qwjSlww';
+      
   static const String _model = 'gemini-2.5-flash-lite';
 
   // System instructions kept short to save tokens
