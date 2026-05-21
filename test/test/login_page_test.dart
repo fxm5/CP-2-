@@ -11,7 +11,6 @@ void main() {
         home: LoginPage(),
       ),
     );
-
     expect(find.byType(TextField), findsNWidgets(2));
     expect(find.byIcon(Icons.email), findsOneWidget);
     expect(find.byIcon(Icons.lock), findsOneWidget);
