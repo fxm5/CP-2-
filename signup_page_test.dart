@@ -22,7 +22,6 @@ void main() {
         home: SignupPage(),
       ),
     );
-
     await tester.enterText(find.byType(TextField).at(0), 'John Doe');
     await tester.enterText(find.byType(TextField).at(1), 'test@gmail.com');
     await tester.enterText(find.byType(TextField).at(2), '99999999');
